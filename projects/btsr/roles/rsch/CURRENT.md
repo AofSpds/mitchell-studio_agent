@@ -6,6 +6,16 @@
 
 전달받음 — 출처: C:/Users/ms1pk/dev/ASA/sessions/MIMIR/weekly/OWNER_DESK_20261129.md · 여섯째 창, 미첼 D14 우선순위표 답(04:35:42 KST 기록).
 
+## 지금 · 2026-11-29 05:56 KST · 미P9·8·10 대조 완료, 누적 12건
+
+미P9·8·10 회신을 MISSION_R05_19.md의 해당 물음에 대조했다. 아래는 공개 자료를 정리한 회신에서 확인한 범위다. 회신 원본은 ASA/operations/pro-usage/answers_20261129/MITCHELL_STUDIO/에 있다.
+
+| 질문 | 회신 근거 | 남은 검증 |
+|---|---|---|
+| 미P9 · 자막 위치와 출력 | CapCut Web에서 피사체를 덮은 문구를 옮긴 예시가 있지만 배경도 함께 움직였다. 한글 줄바꿈이 출력에서 깨진 별도 보고가 있다. | 폰·PC 각각에서 같은 자막 상자만 옮긴 뒤 같은 프레임의 미리보기와 출력 위치·줄바꿈 실측 |
+| 미P8 · 편집기 배포 부품 | MakeMyClip은 ffmpeg-static을 직접 불러온다. OpenFilm 설치기 빌드에는 FFmpeg·FFprobe 및 고지 파일을 넣는 경로가 있다. FrameWright의 출력 코드에서는 Mediabunny 사용을 확인했다. | 선택할 배포판의 실제 파일 목록·대응 소스·허가 원문 대조. OpenFilm의 소스 안내 파일만으로 전체 연결 부품의 대응 소스는 미확인 |
+| 미P10 · 승인 뒤 늦은 출력 | Filmcrew Studio에는 A컷 출력 중 B컷이 추가되면 A 파일이 B컷 최종본으로 기록될 수 있었던 수정 기록이 있다. 완료 처리에도 승인 시점의 컷 ID를 쓰도록 고쳤다. | B 승인·전달 뒤 A의 완료 통지가 늦게 왔을 때 수신함의 파일 해시와 자막이 승인한 B와 일치하는지 |
+
 ## 지금 · 2026-11-29 05:17 KST · 미P14·7·15 회신 대조 완료
 
 35건 중 발송 10, 회신 9, 누적 검토 9건. 질문 원문은 sub/s55_prochat_mission/MISSION_R05_19.md, 회신은 ASA/operations/pro-usage/answers_20261129/MITCHELL_STUDIO/에 있다. 아래는 회신의 공개 근거를 원 질문과 대조한 결과다. 실제 기기 시험은 별도다.
