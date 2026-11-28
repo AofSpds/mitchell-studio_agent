@@ -1,5 +1,11 @@
 # MITCHELL_STUDIO/BTSR/RSCH 지금 상태
 
+## D14 · 첫 판의 수동 편집 기준 (2026-11-29 04:37 KST 반영)
+
+앱의 목표는 동영상 제작 전반의 환경을 지원하는 것이다(D14·C42). 첫 판에서 사람이 초안을 고치는 기능은 OpenCut 수준을 기준으로 삼는다. PC와 휴대폰에서 편집하는 흐름을 이 기준에 맞춰 대조한다. 개별 필수 기능과 내장할 편집기는 이번 답에서 지정하지 않았다.
+
+전달받음 — 출처: C:/Users/ms1pk/dev/ASA/sessions/MIMIR/weekly/OWNER_DESK_20261129.md · 여섯째 창, 미첼 D14 우선순위표 답(04:35:42 KST 기록).
+
 ## 지금 · 2026-11-29 04:29 KST · 도착한 회신 6건 대조 완료
 
 프로챗 35건 중 발송 7건, 회신 6건, 원 질문과 대조한 회신 6건. 미P14는 04:26 발송 뒤 회신 대기, 미발송 28건. 전송 기록은 ASA/sessions/MIMIR/weekly/send_packets_20261129/PROGRESS_MITCHELL_STUDIO.md. 미P5 검토는 sub/s55_prochat_mission/REVIEW_MIP5.md, 아래 다섯 회신은 ASA/operations/pro-usage/answers_20261129/MITCHELL_STUDIO/에 있다. 아래는 회신에서 읽은 사례와 남은 검증이다.
