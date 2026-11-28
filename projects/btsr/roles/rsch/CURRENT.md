@@ -6,6 +6,10 @@
 
 전달받음 — 출처: C:/Users/ms1pk/dev/ASA/sessions/MIMIR/weekly/OWNER_DESK_20261129.md · 여섯째 창, 미첼 D14 우선순위표 답(04:35:42 KST 기록).
 
+## 지금 · 2026-11-29 06:04 KST · 미P16 대조 완료, 누적 13건
+
+질문은 전후 영상 두 개와 독립 음성을 한 초안에 넣었을 때 저장·미리보기·출력 뒤에도 다시 고칠 수 있는지였다. 회신에는 MakeMyClip으로 컷을 정리하고 Remotion 또는 HyperFrames로 합성한 뒤 FFmpeg로 음성을 붙여 완성한 공개 실행 기록이 있다. 실제 예제는 영상과 제품 그림을 나란히 놓고 원영상에서 뽑은 음성을 다시 섞었다. 전후 영상 두 개와 별도 나레이션의 시작점·구도가 출력에 보존되고 같은 편집 화면에서 다시 수정되는지는 미확인이다. 근거는 MISSION_R05_19.md의 미P16과 ASA/operations/pro-usage/answers_20261129/MITCHELL_STUDIO/미P16-겹음성출력.md. 다음 차례 미P11은 05:57 발송.
+
 ## 지금 · 2026-11-29 05:56 KST · 미P9·8·10 대조 완료, 누적 12건
 
 미P9·8·10 회신을 MISSION_R05_19.md의 해당 물음에 대조했다. 아래는 공개 자료를 정리한 회신에서 확인한 범위다. 회신 원본은 ASA/operations/pro-usage/answers_20261129/MITCHELL_STUDIO/에 있다.
