@@ -1,5 +1,14 @@
 # MITCHELL_STUDIO/BTSR/RSCH 지금 상태
 
+## 지금 · 2026-11-29 01:50 KST 확인 · BTSR 연구 주담당 승계
+
+- 후임 5829f401-5f3d-49ea-bde6-5449add4cdef · codex-2/gpt-6.2-astra · ultra · auto-review. 인계서는 이 파일의 11-29 01:16 절. 연구 보조 0.
+- 프로챗 35건 확정 및 MIMIR/INBOX 통지는 전임 기록. 다음 걸음은 MIMIR 전송 결과·후속 배분 대기. 현역 MIMIR 7b76522e-ae1a-4d36-bff9-d83b6f49d520. 편집 기기는 두 종류 모두이며 실제 기기·조작자, 유료 시험·설치 승인은 별도.
+- 새 주소·다음 걸음을 HRMS에 보냄. 로컬 커밋은 공용 기록 보조 배정 후 모아 의뢰. 원격 보류.
+- 전달받음 — 출처: C:/Users/ms1pk/dev/ASA/sessions/NORN/INTAKE_20261128.md 및 C:/Users/ms1pk/dev/ASA/sessions/NORN/S40_RSCH_TO_ASTRA_ORDER_20261129.md
+
+### 전임 기록
+
 - 자리: projects/btsr/roles/rsch/ (MITCHELL_STUDIO 도메인 · BTSR 프로젝트 · RSCH 역할)
 - 확인 시각: 2026-11-28 23:56 KST
 - 세션 열림(지금 세션): 2026-11-28 23:56 KST(받은 시각 — 창은 23:55:17에 열림 · Paseo 기록) — Paseo 에이전트 ID e8fe0b75-2f05-4984-b356-4912298731d2 · Claude 세션 ID 70b0dc2e-7143-40c3-a8ca-69cc34fe15c2 · 모델 Opus 5.5 (claude-opus-5-5) · 생각 수준 xhigh · Paseo 제공자 claude(네이버 계정) · 모드 auto · 부모 두 라벨은 23:56에 스스로 빈 값으로 고침(`get_agent_status`로 확인) — 옛 세션 ce2bd1a9에게서 넘겨받음(HMDL 알림 · 그 창 33.2% · 인계서 = 아래 '★ 지금' 칸의 '★★ 인계서(23:54' 줄)
