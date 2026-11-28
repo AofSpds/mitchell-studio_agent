@@ -1,5 +1,17 @@
 # MITCHELL_STUDIO/BTSR/RSCH 지금 상태
 
+## 지금 · 2026-11-29 04:29 KST · 도착한 회신 6건 대조 완료
+
+프로챗 35건 중 발송 7건, 회신 6건, 원 질문과 대조한 회신 6건. 미P14는 04:26 발송 뒤 회신 대기, 미발송 28건. 전송 기록은 ASA/sessions/MIMIR/weekly/send_packets_20261129/PROGRESS_MITCHELL_STUDIO.md. 미P5 검토는 sub/s55_prochat_mission/REVIEW_MIP5.md, 아래 다섯 회신은 ASA/operations/pro-usage/answers_20261129/MITCHELL_STUDIO/에 있다. 아래는 회신에서 읽은 사례와 남은 검증이다.
+
+| 질문 | 회신에서 확인한 범위 | 남은 검증 |
+|---|---|---|
+| 미P1 전체 제작 반복 | 다른 촬영본에 한국어 쇼츠 제작 절차를 다시 쓴 기록이 있다. 두 번째 결과는 음성 문제로 다시 편집했다. | 얼굴 처리·한글 자막·게시글·폰 수신까지 두 번째 작업에서도 성공하는지 |
+| 미P2 편집기 내장 | FrameOS는 OpenCut으로 터치 편집과 자막을 운영했다고 보고했다. Narreme 참가자는 자동 배치 사진·주석 순서를 고쳤다. | 사진·영상 혼합 초안을 PC와 실제 폰에서 고치고 재열기·출력까지 반복하는지 |
+| 미P3 휴대폰 왕복 | Breezecut 자막 수정·재열기는 Mac의 좁은 화면에서 확인됐다. 실제 폰에서는 별도 사례에 이미지 접수 실패가 보고됐다. | 실제 폰의 접수·부분 수정·결과 수신과 PC에서 같은 작업 이어가기 |
+| 미P13 폰 편집 중단 | iPhone Safari에서 다른 앱을 사용한 뒤 열린 프로젝트가 사라진 보고가 있다. 폰 업로드 실패와 순서 충돌은 각각 다른 사례다. | 폰에서 사진 교체 전송이 끊긴 사이 PC에서 순서를 바꿨을 때 두 변경이 각 한 번씩 보존되는지 |
+| 미P6 사람 고침 보존 | Timeline Studio에는 10초 시험 영상을 나눈 뒤 다시 열었을 때 5초만 복원된 보고와 후속 수정 보고가 있다. Kdenlive에는 자막 시각이 달라진 보고가 있다. | 사람이 고친 컷·구도·자막이 재열기와 다른 장면 자동 수정 뒤에도 유지되는지 |
+
 ## 지금 · 2026-11-29 04:22 KST · 프로챗 회신 대조
 
 프로챗 35건 중 발송 6건, 회신 5건, 발송 뒤 회신 대기 1건, 미발송 29건. 전송 확인은 ASA/sessions/MIMIR/weekly/send_packets_20261129/PROGRESS_MITCHELL_STUDIO.md 기준. 미P5 회신은 역할 prochat/에, 후속 회신은 ASA/operations/pro-usage/answers_20261129/MITCHELL_STUDIO/에 저장된다. 미P5 5개 항목의 회신 대조 결과는 sub/s55_prochat_mission/REVIEW_MIP5.md에 기록했다.
