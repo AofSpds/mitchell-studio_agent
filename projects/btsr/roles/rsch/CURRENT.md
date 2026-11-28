@@ -1,5 +1,9 @@
 # MITCHELL_STUDIO/BTSR/RSCH 지금 상태
 
+## 지금 · 2026-11-29 04:22 KST · 프로챗 회신 대조
+
+프로챗 35건 중 발송 6건, 회신 5건, 발송 뒤 회신 대기 1건, 미발송 29건. 전송 확인은 ASA/sessions/MIMIR/weekly/send_packets_20261129/PROGRESS_MITCHELL_STUDIO.md 기준. 미P5 회신은 역할 prochat/에, 후속 회신은 ASA/operations/pro-usage/answers_20261129/MITCHELL_STUDIO/에 저장된다. 미P5 5개 항목의 회신 대조 결과는 sub/s55_prochat_mission/REVIEW_MIP5.md에 기록했다.
+
 ## 지금 · 2026-11-29 01:50 KST 확인 · BTSR 연구 주담당 승계
 
 - 후임 5829f401-5f3d-49ea-bde6-5449add4cdef · codex-2/gpt-6.2-astra · ultra · auto-review. 인계서는 이 파일의 11-29 01:16 절. 연구 보조 0.
